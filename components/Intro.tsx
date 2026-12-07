@@ -2,7 +2,7 @@ import CountUp from "@/components/CountUp";
 import Reveal from "@/components/Reveal";
 
 const STATS = [
-  { value: 11, suffix: "+", label: "PROJECTS SHIPPED" },
+  { value: 12, suffix: "+", label: "PROJECTS SHIPPED" },
   { value: 1, suffix: "+", label: "Year of Working Experience" },
   { value: 2, suffix: "+", label: "TEAM SUBMISSIONS" },
 ];
@@ -32,8 +32,9 @@ export default function Intro() {
           engineering student at Aptech. I build complete web apps with MERN,
           Next.js, Astro and Postgres, from login and database to admin panel and
           deployment. At CheelTech I rebuilt Kanwal Quran Academy on EmDash CMS
-          (98 desktop, 100 mobile on PageSpeed) and revamped the SignSolution
-          website. I also shipped three CodeAlpha internship projects and two team
+          (98 desktop, 100 mobile on PageSpeed), designed and built an animated
+          awards microsite, and revamped the website for SignSolution, the
+          company&apos;s own product. I also shipped three CodeAlpha internship projects and two team
           submissions. Open to full-time roles, internships and freelance
           projects.
         </p>

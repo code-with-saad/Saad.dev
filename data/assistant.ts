@@ -45,6 +45,7 @@ const PROJECT_KEYWORDS: Record<string, string[]> = {
   palettero: ["palettero", "palette", "color tool", "theme tool"],
   "kanwal-quran-academy": ["kanwal", "quran", "academy", "emdash", "wordpress"],
   signsolution: ["signsolution", "sign solution", "email signature", "signature"],
+  "impact-awards": ["awards", "microsite", "three js", "threejs", "gsap", "lenis", "animation"],
   dinepine: ["dinepine", "dine pine", "pos", "restaurant", "billing"],
   eventsphere: ["eventsphere", "event sphere", "event", "expo"],
   nexoria: ["nexoria", "ecommerce", "e commerce", "stripe", "store"],
@@ -107,7 +108,7 @@ const CURATED: Entry[] = [
       "work samples",
     ],
     answer: {
-      text: "Saad has shipped eleven projects. The current ones are Palettero (AI color and theme tool), Kanwal Quran Academy and SignSolution (client sites at CheelTech LLC), DinePine (restaurant POS), EventSphere (event management), Nexoria (e-commerce with Stripe), Huddle (real-time project management) and Circl (social platform). Earlier work: MarketLink, A1 Uniforms and COVID Care. Every card in Selected work has screenshots, stack and links.",
+      text: "Saad has shipped twelve projects. The current ones are Palettero (AI color and theme tool), Kanwal Quran Academy (client site), an animated awards microsite and the SignSolution website (all at CheelTech LLC), DinePine (restaurant POS), EventSphere (event management), Nexoria (e-commerce with Stripe), Huddle (real-time project management) and Circl (social platform). Earlier work: MarketLink, A1 Uniforms and COVID Care. Every card in Selected work has screenshots, stack and links.",
       links: [
         section("Selected work", "work"),
         { label: "GitHub profile", href: GITHUB_URL },
@@ -213,7 +214,7 @@ const CURATED: Entry[] = [
       "history",
     ],
     answer: {
-      text: "Nov 2026 to present: Full Stack Developer Intern at CheelTech LLC, Karachi, where he rebuilt Kanwal Quran Academy on EmDash CMS and revamped the SignSolution website. Sep to Oct 2026: Full Stack Development Intern at CodeAlpha, where he built Nexoria, Circl and Huddle. 2024 to present: Advanced Diploma in Software Engineering at Aptech Worldwide, FB Area Campus Karachi, with team projects EventSphere and MarketLink.",
+      text: "Nov 2026 to present: Full Stack Developer Intern at CheelTech LLC, Karachi, where he rebuilt Kanwal Quran Academy on EmDash CMS, designed and built an animated awards microsite with Three.js, GSAP and Lenis, and revamped the website for SignSolution, the company's own product. Sep to Oct 2026: Full Stack Development Intern at CodeAlpha, where he built Nexoria, Circl and Huddle. 2024 to present: Advanced Diploma in Software Engineering at Aptech Worldwide, FB Area Campus Karachi, with team projects EventSphere and MarketLink.",
       links: [section("Experience", "experience")],
     },
   },

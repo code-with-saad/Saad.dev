@@ -17,7 +17,7 @@ const EXPERIENCE: ExperienceItem[] = [
     role: "Full Stack Developer Intern",
     org: "CheelTech LLC, Karachi (on-site)",
     summary:
-      "Rebuilt Kanwal Quran Academy on EmDash CMS, Astro and Cloudflare Workers after its WordPress site was hacked, reaching 98 desktop and 100 mobile on PageSpeed. Revamped the SignSolution website in Next.js, and now building a second EmDash site with editor-managed image galleries.",
+      "Rebuilt Kanwal Quran Academy on EmDash CMS, Astro and Cloudflare Workers after its WordPress site was hacked, reaching 98 desktop and 100 mobile on PageSpeed. Designed and built an animated awards microsite with Three.js, GSAP and Lenis, revamped the website for SignSolution, the company's own product, and now building a second EmDash site with editor-managed image galleries.",
   },
   {
     dates: "Sep - Oct 2026",

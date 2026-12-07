@@ -8,6 +8,11 @@ import {
 } from "react-icons/lu";
 import {
   SiAstro,
+  SiBootstrap,
+  SiGreensock,
+  SiLeaflet,
+  SiRedux,
+  SiThreedotjs,
   SiCloudflare,
   SiCloudflareworkers,
   SiCloudinary,
@@ -71,6 +76,13 @@ const TECH_ICONS: Record<string, IconType> = {
   Vite: SiVite,
   Vercel: SiVercel,
   Ably: LuRadio,
+  "Three.js": SiThreedotjs,
+  GSAP: SiGreensock,
+  Lenis: LuSparkles,
+  "Redux Toolkit": SiRedux,
+  Leaflet: SiLeaflet,
+  Bootstrap: SiBootstrap,
+  Recharts: LuBox,
 };
 
 export default function TechIcon({
