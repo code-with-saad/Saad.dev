@@ -126,7 +126,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "Each restaurant is its own organization and every record is scoped to it, so one deployment serves many businesses. Staff sign in with a role (admin, manager, cashier, kitchen or waiter), or with a custom role that only sees the modules it is given. The API is Express and Mongoose across 13 models, and the admin side charts sales with Recharts.",
     tech: ["React", "Vite", "Node.js", "Express", "MongoDB", "Recharts"],
-    image: "/projects/mockups/dinepine.png",
+    image: "/projects/mockups/dinepine-pos.png",
     live: "https://dinepine-pos.vercel.app",
     github: "https://github.com/code-with-saad/POS",
     hardCalls: [

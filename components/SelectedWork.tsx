@@ -42,6 +42,24 @@ const FILTERS: { id: FilterId; label: string; count: number }[] = [
   },
 ];
 
+// Each filter opens with the project that best represents it, so the
+// filtered views don't all start with the same card.
+const LEAD_PROJECT: Record<FilterId, string | null> = {
+  all: null,
+  live: "kanwal-quran-academy",
+  "full-stack": "dinepine",
+  saas: "eventsphere",
+  earlier: null,
+};
+
+function withLeadFirst(projects: Project[], filter: FilterId) {
+  const lead = LEAD_PROJECT[filter];
+  if (!lead) return projects;
+  return [...projects].sort(
+    (a, b) => Number(b.slug === lead) - Number(a.slug === lead)
+  );
+}
+
 function matches(project: Project, filter: FilterId) {
   if (filter === "all") return true;
   if (filter === "live") return project.live !== null;
@@ -287,7 +305,10 @@ function HardCalls({ project }: { project: Project }) {
 export default function SelectedWork() {
   const [filter, setFilter] = useState<FilterId>("all");
 
-  const visible = PROJECTS.filter((project) => matches(project, filter));
+  const visible = withLeadFirst(
+    PROJECTS.filter((project) => matches(project, filter)),
+    filter
+  );
   const mainProjects = visible.filter((project) => project.group === "main");
   const earlierProjects = visible.filter(
     (project) => project.group === "earlier"
