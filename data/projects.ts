@@ -48,7 +48,7 @@ export const PROJECTS: Project[] = [
       "Vitest",
       "GitHub Actions",
     ],
-    image: "/projects/palettero.png",
+    image: "/projects/mockups/palettero.png",
     live: "https://app.palettero.workers.dev/",
     github: null,
     hardCalls: [
@@ -91,7 +91,7 @@ export const PROJECTS: Project[] = [
       "Cloudflare R2",
       "Zod",
     ],
-    image: "/projects/kanwal.png",
+    image: "/projects/mockups/kanwal.png",
     live: "https://kanwalquranacademy.com/",
     github: null,
     hardCalls: [
@@ -126,7 +126,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "Each restaurant is its own organization and every record is scoped to it, so one deployment serves many businesses. Staff sign in with a role (admin, manager, cashier, kitchen or waiter), or with a custom role that only sees the modules it is given. The API is Express and Mongoose across 13 models, and the admin side charts sales with Recharts.",
     tech: ["React", "Vite", "Node.js", "Express", "MongoDB", "Recharts"],
-    image: "/projects/dinepine.png",
+    image: "/projects/mockups/dinepine.png",
     live: "https://dinepine-pos.vercel.app",
     github: "https://github.com/code-with-saad/POS",
     hardCalls: [
@@ -167,7 +167,7 @@ export const PROJECTS: Project[] = [
       "Cloudinary",
       "Vitest",
     ],
-    image: "/projects/eventsphere.png",
+    image: "/projects/mockups/eventsphere.png",
     live: null,
     github: "https://github.com/code-with-saad/eventsphere",
     post: "https://www.linkedin.com/feed/update/urn:li:activity:7503135119826837504/",
@@ -203,7 +203,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "The brief was a launch page for the 2027 edition: explain the awards, list the categories, take nominations and sell sponsorship packages, with a gallery and video from the previous year. I designed every section, then built it in plain HTML, CSS and JavaScript so it could drop into the publisher's existing site. The hero year is drawn from Three.js particles, sections animate in with GSAP ScrollTrigger, and Lenis keeps the scrolling smooth on every device. Built at CheelTech LLC.",
     tech: ["HTML", "CSS", "JavaScript", "Three.js", "GSAP", "Lenis"],
-    image: "/projects/impact-awards.png",
+    image: "/projects/mockups/impact-awards.png",
     live: null,
     github: null,
     hardCalls: [
@@ -234,7 +234,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "SignSolution turns every email a team sends into a place to promote a launch, event or sponsor. For the revamp, I wanted visitors to understand the product by trying it rather than reading a feature list, so I built a use-case switcher for launches, events, sponsorships and awards, a reach estimator for banner views and clicks, and a chaptered video walkthrough that jumps to the part you want.",
     tech: ["Next.js", "React", "Vercel"],
-    image: "/projects/signsolution.png",
+    image: "/projects/mockups/signsolution.png",
     live: "https://signsolution.xyz/",
     github: null,
     featured: false,
@@ -251,7 +251,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "Shoppers search, filter by category, price and stock, and sort the catalog, then pay through a Stripe PaymentIntent flow and download PDF invoices from their order history. A guest cart merges into the account on login. Admins manage products and order status and see a 30-day revenue and order chart. JWT auth with user and admin roles, light and dark mode, and a mobile filter drawer.",
     tech: ["React", "Vite", "Node.js", "Express", "MongoDB", "Stripe", "Recharts"],
-    image: "/projects/nexoria.png",
+    image: "/projects/mockups/nexoria.png",
     live: "https://codealpha-nexoria.vercel.app/",
     github: "https://github.com/code-with-saad/CodeAlpha_Nexoria",
     featured: false,
@@ -268,7 +268,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "Teams get boards with custom columns and drag and drop, plus list and calendar views. Cards hold markdown descriptions, assignees, labels, priorities, due dates, checklists, Cloudinary attachments and threaded comments with mentions. Owner, admin, member and viewer roles are checked on the server, invites go by username, email or a revocable link, and notifications cover assignments, mentions and due dates. Search, a Ctrl+K command palette, an activity log and a project dashboard round it out.",
     tech: ["React", "Vite", "Node.js", "Express", "MongoDB", "Ably", "Cloudinary"],
-    image: "/projects/huddle.png",
+    image: "/projects/mockups/huddle.png",
     live: "https://huddle-xyz.vercel.app/",
     github: "https://github.com/code-with-saad/CodeAlpha_Huddle",
     hardCalls: [
@@ -299,7 +299,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "The home feed has Everyone and Following tabs with cursor-based pagination, so it never loads the whole database. Hashtags link to tag pages and trend over the last 48 hours, and suggested people come from who your friends already follow. Admins get an activity chart, a reports queue for posts and profiles, an audit trail and CSV exports. Mobile-first, with WCAG AA contrast and keyboard support.",
     tech: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Cloudinary"],
-    image: "/projects/circl.png",
+    image: "/projects/mockups/circl.png",
     live: "https://codealpha-circl.vercel.app/",
     github: "https://github.com/code-with-saad/CodeAlpha_Circl",
     featured: false,
@@ -316,7 +316,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "Three roles: customers browse markets and order, farmers manage their stall, stock and orders, and an admin approves farmers and runs the platform. Markets are shown with OpenStreetMap and Leaflet, with routes and Google Maps links. The app is available in English and Urdu with right-to-left layout. Built in the End-to-End Web Solutions category of TechWiz 7.",
     tech: ["React", "Vite", "Node.js", "Express", "MongoDB", "Leaflet", "Bootstrap"],
-    image: "/projects/marketlink.png",
+    image: "/projects/mockups/marketlink.png",
     live: null,
     github: "https://github.com/code-with-saad/FBA_Omniverse",
     featured: false,
@@ -333,7 +333,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "A multi-page site with a filterable product catalog and about, contact and feedback pages, built without a framework.",
     tech: ["JavaScript", "HTML", "CSS", "Tailwind CSS"],
-    image: "/projects/a1uniforms.png",
+    image: "/projects/mockups/a1uniforms.png",
     live: "https://a1uniforms.vercel.app",
     github: "https://github.com/code-with-saad/E-PROJECT",
     featured: false,
@@ -350,7 +350,7 @@ export const PROJECTS: Project[] = [
     caseStudy:
       "Patients register, book an appointment based on each center's availability and follow its status. The admin portal shows totals for bookings, vaccines and users, tracks vaccine inventory across centers, and approves or updates booking requests.",
     tech: ["PHP", "MySQL", "JavaScript", "Bootstrap"],
-    image: "/projects/covidcare.png",
+    image: "/projects/mockups/covidcare.png",
     live: "https://covid-care.infinityfree.io/",
     github: "https://github.com/code-with-saad/Covid-Care",
     featured: false,
