@@ -43,10 +43,12 @@ type Entry = {
 
 const PROJECT_KEYWORDS: Record<string, string[]> = {
   palettero: ["palettero", "palette", "color tool", "theme tool"],
+  "kanwal-quran-academy": ["kanwal", "quran", "academy", "emdash", "wordpress"],
+  signsolution: ["signsolution", "sign solution", "email signature", "signature"],
   dinepine: ["dinepine", "dine pine", "pos", "restaurant", "billing"],
   eventsphere: ["eventsphere", "event sphere", "event", "expo"],
   nexoria: ["nexoria", "ecommerce", "e commerce", "stripe", "store"],
-  huddle: ["huddle", "websocket", "real time"],
+  huddle: ["huddle", "ably", "websocket", "real time", "kanban"],
   circl: ["circl", "circle", "social"],
   marketlink: ["marketlink", "market link", "farmers market"],
   a1uniforms: ["a1 uniforms", "a1uniforms", "a1", "uniforms"],
@@ -87,7 +89,7 @@ const CURATED: Entry[] = [
       "student",
     ],
     answer: {
-      text: "Muhammad Saad is a software engineer and full stack developer based in Karachi, Pakistan. He is studying for an Advanced Diploma in Software Engineering at Aptech and builds complete web apps, from login and database design to admin screens and deployment. He is also a Full Stack Development Intern at CodeAlpha.",
+      text: "Muhammad Saad is a software engineer and full stack developer based in Karachi, Pakistan. He works as a Full Stack Developer Intern at CheelTech LLC, is studying for an Advanced Diploma in Software Engineering at Aptech, and builds complete web apps, from login and database design to admin screens and deployment.",
       links: [section("About", "about"), section("Contact", "contact")],
     },
   },
@@ -105,7 +107,7 @@ const CURATED: Entry[] = [
       "work samples",
     ],
     answer: {
-      text: "Saad has shipped nine projects. The current ones are Palettero (AI color and theme tool), DinePine (restaurant POS), EventSphere (event management), Nexoria (e-commerce with Stripe), Huddle (real-time project management) and Circl (social platform). Earlier work: MarketLink, A1 Uniforms and COVID Care. Every card in Selected work has screenshots, stack and links.",
+      text: "Saad has shipped eleven projects. The current ones are Palettero (AI color and theme tool), Kanwal Quran Academy and SignSolution (client sites at CheelTech LLC), DinePine (restaurant POS), EventSphere (event management), Nexoria (e-commerce with Stripe), Huddle (real-time project management) and Circl (social platform). Earlier work: MarketLink, A1 Uniforms and COVID Care. Every card in Selected work has screenshots, stack and links.",
       links: [
         section("Selected work", "work"),
         { label: "GitHub profile", href: GITHUB_URL },
@@ -165,6 +167,8 @@ const CURATED: Entry[] = [
       "react",
       "nextjs",
       "next js",
+      "astro",
+      "cms",
       "flutter",
       "tailwind",
       "tailwind css",
@@ -191,7 +195,7 @@ const CURATED: Entry[] = [
       "postman",
     ],
     answer: {
-      text: "Daily: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express and MongoDB. Fluent: Python, Dart, SQL, Flutter and FastAPI, plus REST and GraphQL APIs, Socket.io and JWT. Data: PostgreSQL, MySQL, Redis and Supabase. Ship and ops: Vercel, Render, Cloudflare, Docker, GitHub Actions and Postman.",
+      text: "Daily: TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS, Node.js, Express, MongoDB and EmDash CMS. Fluent: Python, Dart, SQL, Flutter and FastAPI, plus REST and GraphQL APIs, Socket.io, Ably, JWT and Zod. Data: PostgreSQL, MySQL, Redis, Supabase and Cloudflare D1. Ship and ops: Vercel, Cloudflare Workers, Render, Netlify, Docker and GitHub Actions. Testing: Vitest, Playwright and Testing Library.",
       links: [section("Stack", "stack")],
     },
   },
@@ -201,13 +205,15 @@ const CURATED: Entry[] = [
       "worked",
       "work experience",
       "codealpha",
+      "cheeltech",
+      "cheel tech",
       "code alpha",
       "intern",
       "team",
       "history",
     ],
     answer: {
-      text: "2026: Full Stack Development Intern at CodeAlpha, where he built Nexoria, Circl and Huddle. 2024 to present: Advanced Diploma in Software Engineering at Aptech Worldwide, FB Area Campus Karachi, with team projects EventSphere and MarketLink.",
+      text: "Nov 2026 to present: Full Stack Developer Intern at CheelTech LLC, Karachi, where he rebuilt Kanwal Quran Academy on EmDash CMS and revamped the SignSolution website. Sep to Oct 2026: Full Stack Development Intern at CodeAlpha, where he built Nexoria, Circl and Huddle. 2024 to present: Advanced Diploma in Software Engineering at Aptech Worldwide, FB Area Campus Karachi, with team projects EventSphere and MarketLink.",
       links: [section("Experience", "experience")],
     },
   },
@@ -238,12 +244,10 @@ const CURATED: Entry[] = [
       "learning now",
       "building now",
       "working on",
-      "fastapi",
-      "docker",
       "palettero now",
     ],
     answer: {
-      text: "He is currently building Palettero, an AI color and theme tool, and learning FastAPI, PostgreSQL and Docker.",
+      text: "He is currently building his second EmDash CMS site at CheelTech LLC, with editor-managed image galleries, and working on Palettero, an AI color and theme tool, on the side.",
       links: [
         { label: "Palettero live", href: "https://app.palettero.workers.dev/" },
         section("Selected work", "work"),
@@ -256,7 +260,7 @@ const CONTACT_ENTRIES: Entry[] = [
   {
     keywords: ["github", "repos", "repo", "repository", "repositories", "source code"],
     answer: {
-      text: "His code is on GitHub at github.com/code-with-saad. Public repos include DinePine, EventSphere, Nexoria, Huddle, Circl, MarketLink, A1 Uniforms and COVID Care. Palettero is live, but its repository is not public.",
+      text: "His code is on GitHub at github.com/code-with-saad. Public repos include DinePine, EventSphere, Nexoria, Huddle, Circl, MarketLink, A1 Uniforms and COVID Care. Palettero, Kanwal Quran Academy and SignSolution are live, but their repositories are not public.",
       links: [
         { label: "GitHub profile", href: GITHUB_URL },
         section("Selected work", "work"),

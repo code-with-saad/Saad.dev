@@ -6,7 +6,7 @@ function normalize(value: string) {
   return withProtocol.replace(/\/+$/, "");
 }
 
-export const SITE_URL = normalize(configured || vercel || "saad-dev.vercel.app");
+export const SITE_URL = normalize(configured || vercel || "saad-devv.vercel.app");
 export const SITE_NAME = "Muhammad Saad";
 export const SITE_TITLE = "Muhammad Saad | Full-Stack Developer";
 export const SITE_DESCRIPTION =

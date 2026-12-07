@@ -7,7 +7,10 @@ import {
   LuSparkles,
 } from "react-icons/lu";
 import {
+  SiAstro,
+  SiCloudflare,
   SiCloudflareworkers,
+  SiCloudinary,
   SiCss,
   SiExpress,
   SiGithubactions,
@@ -26,6 +29,8 @@ import {
   SiSupabase,
   SiTailwindcss,
   SiTypescript,
+  SiVercel,
+  SiVite,
   SiVitest,
   SiZod,
 } from "react-icons/si";
@@ -58,6 +63,14 @@ const TECH_ICONS: Record<string, IconType> = {
   CSS: SiCss,
   PHP: SiPhp,
   MySQL: SiMysql,
+  Astro: SiAstro,
+  "EmDash CMS": SiCloudflare,
+  "Cloudflare D1": SiCloudflare,
+  "Cloudflare R2": SiCloudflare,
+  Cloudinary: SiCloudinary,
+  Vite: SiVite,
+  Vercel: SiVercel,
+  Ably: LuRadio,
 };
 
 export default function TechIcon({

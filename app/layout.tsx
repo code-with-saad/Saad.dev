@@ -69,7 +69,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Muhammad Saad, full-stack developer: I build full stack products that hold up in production.",
+        alt: "Muhammad Saad, full-stack developer: I design and build fast, reliable web products, end to end.",
       },
     ],
   },

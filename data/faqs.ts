@@ -14,13 +14,13 @@ export const FAQS: FaqItem[] = [
   {
     question: "What is your main stack?",
     answer:
-      "TypeScript, JavaScript, React, Next.js and Tailwind CSS on the front end. Node.js, Express and FastAPI on the back end, with MongoDB, PostgreSQL, MySQL, Redis and Supabase for data. I ship with Vercel, Render, Cloudflare, Docker and GitHub Actions.",
+      "TypeScript, JavaScript, React, Next.js, Astro and Tailwind CSS on the front end. Node.js, Express and FastAPI on the back end, with MongoDB, PostgreSQL, MySQL, Redis, Supabase and Cloudflare D1 for data, and EmDash CMS for content sites. I ship with Vercel, Cloudflare Workers, Render, Docker and GitHub Actions, and test with Vitest and Playwright.",
     keywords: ["main stack", "tech stack", "stack"],
   },
   {
     question: "Which projects are live?",
     answer:
-      "Palettero, DinePine, Nexoria, Circl, Huddle and A1 Uniforms have live links on their cards in Selected work. EventSphere, MarketLink and COVID Care are on GitHub.",
+      "Palettero, Kanwal Quran Academy, SignSolution, DinePine, Nexoria, Circl, Huddle, A1 Uniforms and COVID Care have live links on their cards in Selected work. EventSphere and MarketLink are on GitHub.",
     keywords: ["live", "deployed", "demo", "live link", "hosted"],
   },
   {

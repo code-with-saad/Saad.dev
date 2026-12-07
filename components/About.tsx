@@ -24,13 +24,15 @@ export default function About() {
         className="mt-7 max-w-[660px] space-y-5 text-[19px] leading-[1.65] text-pretty text-muted"
       >
         <p>
-          I&apos;m a software engineering student at Aptech in Karachi. Most of what I
-          know comes from building{" "}
+          I&apos;m a full stack developer intern at CheelTech LLC and a software
+          engineering student at Aptech in Karachi. Most of what I know comes from
+          building{" "}
           <strong className="text-ink">complete apps</strong>: auth, database,
           admin panel and deployment, not just the frontend.
         </p>
         <p>
-          My main stack is MERN, with Postgres for relational data. I use AI coding
+          My main stack is MERN, with Postgres for relational data. At work I also
+          build fast content sites with Astro and EmDash CMS on Cloudflare. I use AI coding
           tools and check their output myself, because I only ship code I
           understand. I&apos;d rather ship something small end to end than half-finish
           something impressive. Right now I&apos;m open to{" "}

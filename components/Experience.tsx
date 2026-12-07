@@ -1,5 +1,9 @@
 import Reveal from "@/components/Reveal";
 
+const CERTIFICATIONS = [
+  { name: "Python (Basic)", issuer: "HackerRank", date: "Oct 2026" },
+];
+
 type ExperienceItem = {
   dates: string;
   role: string;
@@ -9,7 +13,14 @@ type ExperienceItem = {
 
 const EXPERIENCE: ExperienceItem[] = [
   {
-    dates: "2026",
+    dates: "Nov 2026 - Present",
+    role: "Full Stack Developer Intern",
+    org: "CheelTech LLC, Karachi (on-site)",
+    summary:
+      "Rebuilt Kanwal Quran Academy on EmDash CMS, Astro and Cloudflare Workers after its WordPress site was hacked, reaching 98 desktop and 100 mobile on PageSpeed. Revamped the SignSolution website in Next.js, and now building a second EmDash site with editor-managed image galleries.",
+  },
+  {
+    dates: "Sep - Oct 2026",
     role: "Full Stack Development Intern",
     org: "CodeAlpha",
     summary:
@@ -63,6 +74,13 @@ export default function Experience() {
             </li>
           ))}
         </ol>
+
+        <p className="mt-6 font-mono text-[11px] leading-relaxed tracking-[0.04em] text-muted">
+          <span className="tracking-[0.16em] text-accent">CERTIFICATIONS:</span>{" "}
+          {CERTIFICATIONS.map(
+            (cert) => `${cert.name}, ${cert.issuer} (${cert.date})`
+          ).join(" · ")}
+        </p>
       </Reveal>
     </section>
   );

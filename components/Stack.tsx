@@ -29,8 +29,10 @@ const STACK: StackGroup[] = [
     items: [
       { name: "React", level: "daily" },
       { name: "Next.js", level: "daily" },
-      { name: "Flutter", level: "fluent" },
+      { name: "Astro", level: "daily" },
       { name: "Tailwind CSS", level: "daily" },
+      { name: "Framer Motion", level: "fluent" },
+      { name: "Flutter", level: "fluent" },
     ],
   },
   {
@@ -40,10 +42,10 @@ const STACK: StackGroup[] = [
       { name: "Node.js", level: "daily" },
       { name: "Express", level: "daily" },
       { name: "FastAPI", level: "fluent" },
-      { name: "Python", level: "fluent" },
       { name: "REST / GraphQL", level: "fluent" },
-      { name: "Socket.io", level: "fluent" },
+      { name: "Socket.io / Ably", level: "fluent" },
       { name: "JWT", level: "fluent" },
+      { name: "Zod", level: "fluent" },
     ],
   },
   {
@@ -55,6 +57,16 @@ const STACK: StackGroup[] = [
       { name: "MySQL", level: "fluent" },
       { name: "Redis", level: "fluent" },
       { name: "Supabase", level: "fluent" },
+      { name: "Cloudflare D1", level: "fluent" },
+    ],
+  },
+  {
+    area: "CMS / Media",
+    focus: "Content",
+    items: [
+      { name: "EmDash CMS", level: "daily" },
+      { name: "Cloudflare R2", level: "fluent" },
+      { name: "Cloudinary", level: "fluent" },
     ],
   },
   {
@@ -62,11 +74,30 @@ const STACK: StackGroup[] = [
     focus: "Ship",
     items: [
       { name: "Vercel", level: "daily" },
+      { name: "Cloudflare Workers", level: "daily" },
       { name: "Render", level: "fluent" },
-      { name: "Cloudflare", level: "fluent" },
-      { name: "Postman", level: "daily" },
+      { name: "Netlify", level: "fluent" },
       { name: "GitHub Actions", level: "fluent" },
       { name: "Docker", level: "fluent" },
+    ],
+  },
+  {
+    area: "Testing",
+    focus: "Quality",
+    items: [
+      { name: "Vitest", level: "fluent" },
+      { name: "Playwright", level: "fluent" },
+      { name: "Testing Library", level: "fluent" },
+      { name: "Supertest", level: "fluent" },
+    ],
+  },
+  {
+    area: "Tools",
+    focus: "Workflow",
+    items: [
+      { name: "Git", level: "daily" },
+      { name: "Postman", level: "daily" },
+      { name: "Figma", level: "fluent" },
     ],
   },
   {
