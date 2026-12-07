@@ -15,7 +15,7 @@ export default function About() {
         </div>
 
         <h2 id="about-title" className="section-title mt-6">
-          Learning by building real things.
+          Started with Flutter, now shipping for the web.
         </h2>
       </Reveal>
 
@@ -24,20 +24,23 @@ export default function About() {
         className="mt-7 max-w-[660px] space-y-5 text-[19px] leading-[1.65] text-pretty text-muted"
       >
         <p>
-          I&apos;m a full stack developer intern at CheelTech LLC and a software
-          engineering student at Aptech in Karachi. Most of what I know comes from
-          building{" "}
-          <strong className="text-ink">complete apps</strong>: auth, database,
-          admin panel and deployment, not just the frontend.
+          I started in 2022 with Dart and Flutter, moved through Python and
+          Django, and settled on full stack JavaScript. Today I&apos;m a full stack
+          developer intern at CheelTech LLC and a software engineering student at
+          Aptech in Karachi.
         </p>
         <p>
-          My main stack is MERN, with Postgres for relational data. At work I also
-          build fast content sites with Astro and EmDash CMS on Cloudflare. I use AI coding
-          tools and check their output myself, because I only ship code I
-          understand. I&apos;d rather ship something small end to end than half-finish
-          something impressive. Right now I&apos;m open to{" "}
+          I like owning a feature{" "}
+          <strong className="text-ink">from end to end</strong>: the schema, the
+          API, the screens and the deploy. At work that means content sites on
+          Astro and EmDash CMS. On my own, it means MERN and Next.js apps, from a
+          restaurant POS to an AI color tool.
+        </p>
+        <p>
+          I use AI coding tools every day, and I read and test what they write,
+          because I only ship code I understand. I&apos;m open to{" "}
           <strong className="text-ink">
-            internships, full-time roles and freelance projects
+            full-time roles, internships and freelance projects
           </strong>
           .
         </p>
