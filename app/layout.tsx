@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import {
   Bricolage_Grotesque,
   Instrument_Sans,
@@ -45,6 +46,7 @@ export const metadata: Metadata = {
   applicationName: `${SITE_NAME} Portfolio`,
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
+  publisher: SITE_NAME,
   category: "technology",
   keywords: [
     "Muhammad Saad",
@@ -57,6 +59,15 @@ export const metadata: Metadata = {
     "freelance web developer",
   ],
   alternates: { canonical: "/" },
+  verification: {
+    google: "d1yVzv6sWZE8AXfcMUO5bgifshWKZ4yBCiW_ROrOYAM",
+  },
+  referrer: "origin-when-cross-origin",
+  formatDetection: {
+    telephone: false,
+    address: false,
+    email: true,
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -116,6 +127,9 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-canvas text-ink antialiased">
         {children}
+        <Script id="microsoft-clarity" strategy="afterInteractive">
+          {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zugq52wmk9");`}
+        </Script>
       </body>
     </html>
   );

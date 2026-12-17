@@ -12,6 +12,7 @@ import ProjectPreview from "@/components/ProjectPreview";
 import RevealLink from "@/components/RevealLink";
 import StackUsed from "@/components/StackUsed";
 import { PROJECTS } from "@/data/projects";
+import { SITE_URL } from "@/data/site";
 
 export const dynamicParams = false;
 
@@ -92,6 +93,53 @@ export default async function ProjectPage({
       ? [project.image]
       : [];
 
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: `${SITE_URL}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Projects",
+            item: `${SITE_URL}/#work`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: project.name,
+            item: `${SITE_URL}/projects/${project.slug}`,
+          },
+        ],
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": `${SITE_URL}/projects/${project.slug}#project`,
+        name: project.name,
+        description: project.description,
+        dateCreated: project.year,
+        url: `${SITE_URL}/projects/${project.slug}`,
+        ...(project.image
+          ? { image: `${SITE_URL}${project.image}` }
+          : {}),
+        keywords: project.tech.join(", "),
+        creator: {
+          "@type": "Person",
+          name: "Muhammad Saad",
+          url: SITE_URL,
+        },
+        ...(project.live ? { isBasedOnUrl: project.live } : {}),
+      },
+    ],
+  };
+
   const actions = [
     { key: "github", label: "GitHub", href: project.github, Icon: LuGithub },
     {
@@ -113,6 +161,12 @@ export default async function ProjectPage({
       data-project-slug={project.slug}
       className="py-12 min-[900px]:py-16"
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+        }}
+      />
       <RevealLink
         href="/#work"
         revealSelector="[data-home-ready]"

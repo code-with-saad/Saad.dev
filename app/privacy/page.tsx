@@ -3,7 +3,9 @@ import LegalPage from "@/components/LegalPage";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "What this portfolio collects, and what it does not.",
+  description: "How this portfolio uses Microsoft Clarity and handles visitor data.",
+  alternates: { canonical: "/privacy" },
+  robots: { index: true, follow: true },
 };
 
 const EMAIL_LINK_CLASS =
@@ -13,16 +15,26 @@ export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy">
       <p>
-        This site does not use analytics, advertising, or tracking cookies. No
-        analytics tool is installed, and no personal data is collected as you
-        browse.
+        This site uses Microsoft Clarity to understand how visitors use the
+        site. Clarity may collect browsing and interaction data, including
+        session recordings, and may use cookies or similar technologies.
+        Microsoft processes this information under its{" "}
+        <a
+          href="https://privacy.microsoft.com/privacystatement"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={EMAIL_LINK_CLASS}
+        >
+          privacy statement
+        </a>
+        . This site does not use analytics data for advertising.
       </p>
       <p>
-        The only things stored in your browser are your theme preference, a
-        short-lived visit count in session storage, and a small local flag so
-        repeat visits from the same browser are not counted twice. The visitor
-        counter adds to a shared visit total that does not identify you, and
-        none of it is shared with advertisers.
+        Separately, this site stores your theme preference, a short-lived visit
+        count in session storage, and a small local flag so repeat visits from
+        the same browser are not counted twice. The visitor counter adds to a
+        shared visit total that does not identify you, and none of it is shared
+        with advertisers.
       </p>
       <p>
         There is no contact form on this site. The contact section links to

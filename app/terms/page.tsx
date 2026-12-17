@@ -4,6 +4,8 @@ import LegalPage from "@/components/LegalPage";
 export const metadata: Metadata = {
   title: "Terms",
   description: "The terms for using this portfolio.",
+  alternates: { canonical: "/terms" },
+  robots: { index: true, follow: true },
 };
 
 const EMAIL_LINK_CLASS =
